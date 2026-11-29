@@ -1,0 +1,57 @@
+{
+  "_schema": "Append an object to the projects array to add a project. Required: id (unique string), status (Live or POC), category (AI Automation or Sales Ops or Web Build), title_he, title_en, summary_he, summary_en, impact_he, impact_en, stack (array of strings). Optional: url (https link, or an in page anchor such as #demo).",
+  "_example": {
+    "id": "example-project",
+    "status": "POC",
+    "category": "Web Build",
+    "title_he": "שם הפרויקט",
+    "title_en": "Project name",
+    "summary_he": "תיאור קצר של מה שנבנה ולמי.",
+    "summary_en": "One or two sentences on what was built and for whom.",
+    "impact_he": "התוצאה או הערך שהפרויקט מייצר.",
+    "impact_en": "The outcome or value the project delivers.",
+    "stack": ["Tool A", "Tool B"],
+    "url": "https://example.com"
+  },
+  "projects": [
+    {
+      "id": "call-prep-tool",
+      "status": "POC",
+      "category": "Sales Ops",
+      "title_he": "כלי הכנה לשיחת מכירה",
+      "title_en": "Sales call prep tool",
+      "summary_he": "גרסה מתקדמת של הכלי שהוטמע ב⁠Avaton: הופך הקשר של לקוח לקריאת מצב, גישה, הודעת פתיחה ותסריט שיחה, עם טכניקות משא ומתן של כריס ווס ואורן קלאף.",
+      "summary_en": "An upgraded version of the tool rolled out at Avaton: turns client context into a read of the situation, an approach, an opening message and a call script, using Chris Voss and Oren Klaff negotiation techniques.",
+      "impact_he": "הגרסה המקורית הוטמעה אצל כל עשרת הנציגים, עם עלייה של 25% בהרחבת חשבונות ושימור הכנסות בקרב המשתמשים.",
+      "impact_en": "The original version was adopted by all ten reps, with a 25% lift in account expansion and retention activity among users.",
+      "stack": ["ChatGPT", "Prompt design"],
+      "url": "#demo"
+    },
+    {
+      "id": "churn-signals",
+      "status": "POC",
+      "category": "Sales Ops",
+      "title_he": "קריאת סימנים: לקוח בדרך החוצה",
+      "title_en": "Reading the signals: a client on the way out",
+      "summary_he": "מנגנון הזיהוי שבו נתפסו לקוחות אסטרטגיים ב⁠Goldmine לפני נטישה, כדוגמה אינטראקטיבית: כניסות, משיכות וערוץ תקשורת הופכים לאבחנה ולפעולה מומלצת.",
+      "summary_en": "The detection logic used at Goldmine to catch strategic accounts before churn, as an interactive example: logins, withdrawals and contact channel become a diagnosis and a recommended action.",
+      "impact_he": "בעולם ה⁠SaaS הסימנים מתורגמים לשימוש במוצר, צמצום רישיונות ומעורבות איש הקשר.",
+      "impact_en": "In SaaS the same signals map to product usage, seat contraction and champion responsiveness.",
+      "stack": ["Customer health scoring", "Vanilla JS"],
+      "url": "#signals"
+    },
+    {
+      "id": "opportunity-pipeline",
+      "status": "Live",
+      "category": "AI Automation",
+      "title_he": "מערכת אוטומטית לאיתור ולתעדוף הזדמנויות",
+      "title_en": "Automated opportunity discovery and ranking system",
+      "summary_he": "צינור הזדמנויות אוטומטי שמושך נתונים מריבוי מקורות, מסנן כפילויות, מדרג התאמה לפי קריטריונים מוגדרים ומכין מסמכים מותאמים לחמש ההזדמנויות המובילות, תחת אישור אנושי מלא.",
+      "summary_en": "An automated opportunity pipeline that pulls from multiple sources, deduplicates entries, scores fit against defined criteria and prepares tailored materials for the top five, with full human review.",
+      "impact_he": "פועלת כל יום מאז 2026, על Google Workspace ומכסות חינמיות, עם נתונים מאומתים בלבד.",
+      "impact_en": "Runs daily since 2026 on Google Workspace and free tier quotas, using verified data only.",
+      "stack": ["Claude", "Apify", "Google Apps Script", "Google Sheets"],
+      "url": "#system"
+    }
+  ]
+}
